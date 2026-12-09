@@ -1,34 +1,18 @@
 [
-  {
-    "datetime": 1795634108,
-    "type": "unofficial",
-    "version": "23.2",
-    "files": [
-      {
-        "filename": "lineage-23.2-20261125-UNOFFICIAL-x86_64_tv-AB.zip",
-        "url": "https://github.com/LOS-TV-FORK/x86_64_tv-ota/releases/download/v20261125/lineage-23.2-20261125-UNOFFICIAL-x86_64_tv-AB.zip",
-        "sha256": "2a0a7eb4d08cf5ae156f9971737dc03760ed8ae3923efd85faecf99c0b029dc8",
-        "size": 1968841944,
-        "os_patch_level": "2026-06-01",
-        "os_sdk_level": 36,
-        "ota_property_files": "payload_metadata.bin:2541:158762,payload.bin:2541:1968835972,payload_properties.txt:1968838571:156,apex_info.pb:1428:1066,metadata:69:620,metadata.pb:757:623"
-      }
-    ]
-  },
-  {
-    "datetime": 1795547566,
-    "type": "unofficial",
-    "version": "23.2",
-    "files": [
-      {
-        "filename": "lineage-23.2-20261124-UNOFFICIAL-x86_64_tv-AB.zip",
-        "url": "https://github.com/LOS-TV-FORK/x86_64_tv-ota/releases/download/v20261124/lineage-23.2-20261124-UNOFFICIAL-x86_64_tv-AB.zip",
-        "sha256": "1c444068461432a8660f84ca451a2f605f5a4d27aa3b0ecde81de79321e21636",
-        "size": 1968656768,
-        "os_patch_level": "2026-06-01",
-        "os_sdk_level": 36,
-        "ota_property_files": "payload_metadata.bin:2541:158760,payload.bin:2541:1968650796,payload_properties.txt:1968653395:156,apex_info.pb:1428:1066,metadata:69:620,metadata.pb:757:623"
-      }
-    ]
-  }
+    {
+        "datetime": 1796845251,
+        "type": "unofficial",
+        "version": "23.2",
+        "files": [
+            {
+                "filename": "lineage-23.2-20261209-UNOFFICIAL-x86_64_tv-AB.zip",
+                "url": "https://github.com/LOS-TV-FORK/x86_64_tv-ota/releases/download/v20261209/lineage-23.2-20261209-UNOFFICIAL-x86_64_tv-AB.zip",
+                "sha256": "4248090ff6eb6de678e5b69c3b87980d15bdcd5a87e9078f2e2639760877b91b",
+                "size": 1965772602,
+                "os_patch_level": "2026-06-01",
+                "os_sdk_level": 36,
+                "ota_property_files": "payload_metadata.bin:2541:158744,payload.bin:2541:1965766630,payload_properties.txt:1965769229:156,apex_info.pb:1428:1066,metadata:69:620,metadata.pb:757:623"
+            }
+        ]
+    }
 ]
