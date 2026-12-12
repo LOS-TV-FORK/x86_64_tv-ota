@@ -1,5 +1,21 @@
 [
     {
+        "datetime": 1797063689,
+        "type": "unofficial",
+        "version": "23.2",
+        "files": [
+            {
+                "filename": "lineage-23.2-20261212-UNOFFICIAL-x86_64_tv-AB.zip",
+                "url": "https://github.com/LOS-TV-FORK/x86_64_tv-ota/releases/download/v20261212/lineage-23.2-20261212-UNOFFICIAL-x86_64_tv-AB.zip",
+                "sha256": "1e06d3ad9d71a932128327983daaab375e1790d286cbf5f8bb11d0bc7e4c2c68",
+                "size": 1966000676,
+                "os_patch_level": "2026-06-01",
+                "os_sdk_level": 36,
+                "ota_property_files": "payload_metadata.bin:2541:158741,payload.bin:2541:1965994704,payload_properties.txt:1965997303:156,apex_info.pb:1428:1066,metadata:69:620,metadata.pb:757:623"
+            }
+        ]
+    },
+    {
         "datetime": 1796845251,
         "type": "unofficial",
         "version": "23.2",
